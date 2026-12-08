@@ -1,0 +1,32 @@
+{
+  "name": "ToolLens OSINT",
+  "short_name": "ToolLens",
+  "description": "Каталог OSINT-инструментов, плейбуки, Evidence Vault, Legal Shield и WORK-контур.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050817",
+  "theme_color": "#070b19",
+  "categories": [
+    "productivity",
+    "utilities",
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

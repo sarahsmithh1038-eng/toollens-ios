@@ -8283,7 +8283,16 @@ window.addEventListener("DOMContentLoaded", function(){ if (window.TL_ACCESS) wi
   }
   document.addEventListener("DOMContentLoaded", function () {
     showTab();
-    new MutationObserver(showTab).observe(document.body, { childList: true, subtree: true });
+    // приложение прячет вкладку через атрибут hidden — следим и за ним тоже,
+    // иначе вкладка исчезает после любого перерендера
+    new MutationObserver(showTab).observe(document.body, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ["hidden"],
+    });
+    window.addEventListener("hashchange", showTab);
+    for (var i = 1; i <= 6; i++) setTimeout(showTab, i * 400);
   });
 
   var overlay = null;
